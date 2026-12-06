@@ -1,20 +1,21 @@
 #include "push_swap.h"
 
-int	has_duplicates(char **argv, int start)
+int	has_duplicates(int *arr, int size)
 {
-    int i = start;
-    int j;
-    while(argv[i])
-    {
-        j = i + 1;
-        while(argv[j])
-        {
-            if(ft_atoi(argv[i]) == ft_atoi(argv[j]))
-                return (1);
-            j++;
-        }
-        i++;
-    }
-    return(0);
-}
+	int	i;
+	int	j;
 
+	i = 0;
+	while (i < size)
+	{
+		j = i + 1;
+		while (j < size)
+		{
+			if (arr[i] == arr[j])
+				return (1);
+			j++;
+		}
+		i++;
+	}
+	return (0);
+}

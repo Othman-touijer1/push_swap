@@ -5,7 +5,7 @@ static int	get_signe(const char *str, int *i)
 	int	signe;
 
 	signe = 1;
-	if(str[*i] == '+' || str[*i] == '-')
+	if (str[*i] == '+' || str[*i] == '-')
 	{
 		if (str[*i] == '-')
 			signe = (-1);
@@ -16,15 +16,15 @@ static int	get_signe(const char *str, int *i)
 
 int	is_valid_num(char *str)
 {
-	int		i;
-	int		signe;
-	long	result;
+	int i;
+	int signe;
+	long result;
 
 	if (!str)
 		return (0);
 	i = 0;
-	signe = get_signe(str, &i);
 	result = 0;
+	signe = get_signe(str, &i);
 	if (str[i] == '\0')
 		return (0);
 	while (str[i])

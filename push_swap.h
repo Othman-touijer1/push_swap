@@ -1,16 +1,27 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   push_swap.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/06 16:43:27 by ottouije          #+#    #+#             */
+/*   Updated: 2026/12/06 16:43:28 by ottouije         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-#include <unistd.h>
-#include <stdlib.h>
-#include <stdio.h> //remove before push
-#include "libft.h"
+# include "libft.h"
+# include <stdio.h> //remove before push
+# include <stdlib.h>
+# include <unistd.h>
 
 int	is_valid_num(char *str);
-int	has_duplicates(char **argv, int start);
-
-
-
-
+int	has_duplicates(int *arr, int size);
+int	count_num(int argc, char **argv);
+int	process_args(char *argv, int *arr, int *index);
+int	*get_numbers(int argc, char **argv, int *size);
 
 #endif
