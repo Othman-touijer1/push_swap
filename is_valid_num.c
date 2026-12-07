@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   is_valid_num.c                                     :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/07 14:21:08 by ottouije          #+#    #+#             */
+/*   Updated: 2026/12/07 14:24:07 by ottouije         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "push_swap.h"
 
 static int	get_signe(const char *str, int *i)
@@ -16,14 +28,14 @@ static int	get_signe(const char *str, int *i)
 
 int	is_valid_num(char *str)
 {
-	int i;
-	int signe;
-	long result;
+	int		i;
+	int		signe;
+	long	result;
 
-	if (!str)
-		return (0);
 	i = 0;
 	result = 0;
+	if (!str)
+		return (0);
 	signe = get_signe(str, &i);
 	if (str[i] == '\0')
 		return (0);

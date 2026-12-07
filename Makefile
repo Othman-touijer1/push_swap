@@ -2,10 +2,16 @@ NAME = push_swap
 
 CC = cc
 CFLAGS = -Wall -Wextra -Werror -I. -ILIBFT
+
+
 SRCS = has_duplicates.c\
 	   is_valid_num.c\
 	   parse_args.c\
+	   check_flags.c\
 	   main.c
+
+
+
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)

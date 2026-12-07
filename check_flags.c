@@ -1,23 +1,68 @@
 #include "push_swap.h"
 
+int	check_duplicates(char **duplic, int size)
+{
+	int	i;
+	int	j;
+
+	i = 0;
+	while (i < size - 1)
+	{
+		j = i + 1;
+		while (j < size)
+		{
+			if (ft_strcmp(duplic[i], duplic[j]) == 0)
+				return (1);
+			j++;
+		}
+		i++;
+	}
+	return (0);
+}
+
+int	is_valid_flag(char *arg)
+{
+	char	*flags[5];
+	int		j;
+
+	flags[0] = "--simple";
+	flags[1] = "--medium";
+	flags[2] = "--complex";
+	flags[3] = "--adaptive";
+	flags[4] = NULL;
+	j = 0;
+	while (flags[j])
+	{
+		if (ft_strcmp(arg, flags[j]) == 0)
+			return (1);
+		j++;
+	}
+	return (0);
+}
+
 int	check_flags(int argc, char **argv)
 {
-    int i = 1;
-    int j = 0;
-    char *flags[] = {"--simple", "--medium", "--complex", "--adaptive", NULL};
-    char *duplic[] = {0};
-    int f = 0;
-    while(i < argc)
-    {
-        if(ft_strcmp(argv[i] , duplic[f]) == 0)
-            break;
-        if(ft_strcmp(argv[i], flags[j]) == 0)
-            j++;
+	int i;
+	int f;
+	char *duplic[5];
 
-        duplic[f] = argv[i];
-        f++;
-        j++;
-        i++;
-    }
-    return(0);
+	i = 1;
+	f = 0;
+	while (i < argc)
+	{
+		if (argv[i][0] == '-' && argv[i][1] == '-')
+		{
+			if (!is_valid_flag(argv[i]))
+				return (-1);
+			duplic[f++] = argv[i];
+		}
+		else
+			break ;
+		i++;
+	}
+	if (check_duplicates(duplic, f) == 1)
+		return (-1);
+	if (i == argc)
+		return (-1);
+	return (i);
 }

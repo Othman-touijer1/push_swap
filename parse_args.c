@@ -6,19 +6,19 @@
 /*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:42:55 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/06 17:04:44 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/07 14:20:51 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	count_num(int argc, char **argv)
+int	count_num(int argc, char **argv, int start)
 {
 	int	i;
 	int	j;
 	int	counter;
 
-	i = 1;
+	i = start;
 	counter = 0;
 	while (i < argc)
 	{
@@ -58,8 +58,8 @@ int	process_args(char *argv, int *arr, int *index)
 			return (-1);
 		ft_memcpy(str, argv + start, len);
 		str[len] = '\0';
-        if(is_valid_num(str) == 0)
-            return(-1);
+		if (is_valid_num(str) == 0)
+			return (-1);
 		num = ft_atoi(str);
 		free(str);
 		arr[*index] = num;
@@ -68,21 +68,21 @@ int	process_args(char *argv, int *arr, int *index)
 	return (0);
 }
 
-int	*get_numbers(int argc, char **argv, int *size)
+int	*get_numbers(int argc, char **argv, int *size, int start)
 {
 	int *arr;
 	int i;
 	int index;
 
-	*size = count_num(argc, argv);
+	*size = count_num(argc, argv, start);
 	if (*size == 0)
 		return (NULL);
 
 	arr = malloc((*size) * sizeof(int));
 	if (!arr)
 		return (NULL);
-	i = 1;
-    
+	i = start;
+
 	index = 0;
 	while (i < argc)
 	{
