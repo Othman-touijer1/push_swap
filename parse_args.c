@@ -34,12 +34,28 @@ int	count_num(int argc, char **argv, int start)
 	return (counter);
 }
 
+
+char *return_str(char *argv, int *i)
+{
+	int start;
+	char *str;
+ 
+	start = *i;
+	while(argv[*i] && argv[*i] != ' ')
+		(*i)++;
+
+	str = malloc((*i - start + 1) * sizeof(char));
+	if (!str)
+		return(NULL);
+	ft_memcpy(str, argv + start, *i - start);
+	str [*i - start] = '\0';
+	return(str);
+}
+
+
 int	process_args(char *argv, int *arr, int *index)
 {
 	int		i;
-	int		start;
-	int		len;
-	int		num;
 	char	*str;
 
 	i = 0;
@@ -49,21 +65,17 @@ int	process_args(char *argv, int *arr, int *index)
 			i++;
 		if (argv[i] == '\0')
 			break ;
-		start = i;
-		while (argv[i] && argv[i] != ' ')
-			i++;
-		len = i - start;
-		str = malloc((len + 1) * sizeof(char));
-		if (!str)
-			return (-1);
-		ft_memcpy(str, argv + start, len);
-		str[len] = '\0';
+		str = return_str(argv, &i);
+		if(!str)
+			return(-1);
 		if (is_valid_num(str) == 0)
+		{
+			free(str);
 			return (-1);
-		num = ft_atoi(str);
-		free(str);
-		arr[*index] = num;
+		}
+		arr[*index] = ft_atoi(str);
 		(*index)++;
+		free(str);
 	}
 	return (0);
 }
