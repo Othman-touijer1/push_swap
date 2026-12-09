@@ -6,7 +6,7 @@
 /*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:42:55 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/07 14:20:51 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/08 14:33:40 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,24 +34,21 @@ int	count_num(int argc, char **argv, int start)
 	return (counter);
 }
 
-
-char *return_str(char *argv, int *i)
+char	*return_str(char *argv, int *i)
 {
-	int start;
-	char *str;
- 
-	start = *i;
-	while(argv[*i] && argv[*i] != ' ')
-		(*i)++;
+	int		start;
+	char	*str;
 
+	start = *i;
+	while (argv[*i] && argv[*i] != ' ')
+		(*i)++;
 	str = malloc((*i - start + 1) * sizeof(char));
 	if (!str)
-		return(NULL);
+		return (NULL);
 	ft_memcpy(str, argv + start, *i - start);
-	str [*i - start] = '\0';
-	return(str);
+	str[*i - start] = '\0';
+	return (str);
 }
-
 
 int	process_args(char *argv, int *arr, int *index)
 {
@@ -66,8 +63,8 @@ int	process_args(char *argv, int *arr, int *index)
 		if (argv[i] == '\0')
 			break ;
 		str = return_str(argv, &i);
-		if(!str)
-			return(-1);
+		if (!str)
+			return (-1);
 		if (is_valid_num(str) == 0)
 		{
 			free(str);
@@ -82,19 +79,17 @@ int	process_args(char *argv, int *arr, int *index)
 
 int	*get_numbers(int argc, char **argv, int *size, int start)
 {
-	int *arr;
-	int i;
-	int index;
+	int	*arr;
+	int	i;
+	int	index;
 
 	*size = count_num(argc, argv, start);
 	if (*size == 0)
 		return (NULL);
-
 	arr = malloc((*size) * sizeof(int));
 	if (!arr)
 		return (NULL);
 	i = start;
-
 	index = 0;
 	while (i < argc)
 	{

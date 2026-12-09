@@ -6,7 +6,7 @@
 /*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:43:40 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/07 14:54:58 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/09 13:39:32 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ int	main(int argc, char **argv)
 		return (1);
 	start = check_flags(argc, argv);
 	if (start == -1)
-		return (write(2, "Error\n", 6), 1); 
+		return (write(2, "Error\n", 6), 1);
 	arr = get_numbers(argc, argv, &size, start);
 	if (!arr || has_duplicates(arr, size) == 1)
 	{
@@ -31,6 +31,7 @@ int	main(int argc, char **argv)
 		free(arr);
 		return (1);
 	}
+	do_stack()
 	free(arr);
 	return (0);
 }

@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   check_flags.c                                      :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/08 14:27:20 by ottouije          #+#    #+#             */
+/*   Updated: 2026/12/08 14:32:19 by ottouije         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "push_swap.h"
 
 int	check_duplicates(char **duplic, int size)
@@ -42,9 +54,9 @@ int	is_valid_flag(char *arg)
 
 int	check_flags(int argc, char **argv)
 {
-	int i;
-	int f;
-	char *duplic[5];
+	int		i;
+	int		f;
+	char	*duplic[5];
 
 	i = 1;
 	f = 0;
