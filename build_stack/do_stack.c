@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-int	build_stack(t_stack *a, int *arr, int size)
+int	do_stack(t_stack *a, int *arr, int size)
 {
 	t_node	*node;
 	int		i;
@@ -25,7 +25,7 @@ int	build_stack(t_stack *a, int *arr, int size)
 		node = new_node(arr[i]);
 		if (!node)
 		{
-			free_stack(a);
+			free_all(a);
 			return (0);
 		}
 		add_back(a, node);

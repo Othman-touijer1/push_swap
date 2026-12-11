@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-void	free_stack(t_stack *stack)
+void	free_all(t_stack *stack)
 {
 	t_node *temp;
 	if (!stack)

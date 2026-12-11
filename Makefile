@@ -4,10 +4,15 @@ CC = cc
 CFLAGS = -Wall -Wextra -Werror -I. -ILIBFT
 
 
-SRCS = has_duplicates.c\
-	   is_valid_num.c\
-	   parse_args.c\
-	   check_flags.c\
+SRCS = parsing/has_duplicates.c\
+	   parsing/is_valid_num.c\
+	   parsing/parse_args.c\
+	   parsing/check_flags.c\
+	   build_stack/add_back.c\
+	   build_stack/do_stack.c\
+	   build_stack/free_all.c\
+	   build_stack/new_node.c\
+	   disorder.c\
 	   main.c
 
 
