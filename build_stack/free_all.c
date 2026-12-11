@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   free_all.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*   By: haelkhad <haelkhad@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 13:59:46 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/09 13:59:47 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/11 16:33:40 by haelkhad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,8 @@
 
 void	free_all(t_stack *stack)
 {
-	t_node *temp;
+	t_node	*temp;
+
 	if (!stack)
 		return ;
 	while (stack->head)

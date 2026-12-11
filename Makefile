@@ -13,6 +13,8 @@ SRCS = parsing/has_duplicates.c\
 	   build_stack/free_all.c\
 	   build_stack/new_node.c\
 	   disorder.c\
+	   rank.c\
+	   op_swap.c\
 	   main.c
 
 

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*   By: haelkhad <haelkhad@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:43:27 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/10 18:07:08 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/11 17:21:36 by haelkhad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,5 +42,9 @@ void				add_back(t_stack *stack, t_node *node);
 int					do_stack(t_stack *a, int *arr, int size);
 void				free_all(t_stack *stack);
 float this_is_disorder(int *arr, int size);
+void    assign_rank(t_stack *a);
+void	sa_swap(t_stack *a);
+void	sb_swap(t_stack *b);
+void	ss_swap(t_stack *a, t_stack *b);
 
 #endif
