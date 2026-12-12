@@ -6,7 +6,7 @@
 /*   By: haelkhad <haelkhad@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:43:27 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/11 17:21:36 by haelkhad         ###   ########.fr       */
+/*   Updated: 2026/12/12 08:38:51 by haelkhad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,8 +43,14 @@ int					do_stack(t_stack *a, int *arr, int size);
 void				free_all(t_stack *stack);
 float this_is_disorder(int *arr, int size);
 void    assign_rank(t_stack *a);
-void	sa_swap(t_stack *a);
-void	sb_swap(t_stack *b);
-void	ss_swap(t_stack *a, t_stack *b);
+void	op_swap(t_stack *a, t_stack *b);
+void    op_push_a(t_stack *a, t_stack *b);
+void    op_push_b(t_stack *a, t_stack *b);
+void	op_rotate_a(t_stack *a);
+void	op_rotate_b(t_stack *b);
+void	op_rotate_rr(t_stack *a, t_stack *b);
+void	rrotate_a(t_stack *a);
+void	rrotate_b(t_stack *b);
+void	rrotate_both(t_stack *a, t_stack *b);
 
 #endif
