@@ -19,6 +19,7 @@ SRCS = parsing/has_duplicates.c\
 	   op_rotate.c\
 	   op_reverse_rotate.c\
 	   simple_algo.c\
+	   get_mode.c\
 	   main.c
 
 
