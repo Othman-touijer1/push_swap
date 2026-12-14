@@ -19,12 +19,15 @@ int	calculate_chunk_size(int size)
 {
     int i = 0;
     int chunk_num;
+    
+    if(size <= 0)
+        return(0);
     while(i < size)
     {
-        if(i * i == size)
+        if((long)i * i == size)
             chunk_num = i;
 
-        else if(i * i <= size)
+        else if((long)i * i <= size)
             chunk_num = i + 1;
         i++;
     }
@@ -32,18 +35,22 @@ int	calculate_chunk_size(int size)
 }
 
 
-int valid_chunk(t_stack *a, int start, int end)
+void push_chunk(t_stack *a, t_stack *b, int start, int end)
 {
-    t_node = *node;
-    int index = 0;
+    t_node *node;
     node = a->head;
-    while(node)
+    int i = 0;
+    int size = a->size;
+    if(a->head == NULL)
+        return;
+    while(i < size && node)
     {
         if(node->rank >= start && node->rank <= end)
-            return index;
-        index++;
-        node = node->next;
+            op_push_b(a, b);
+        else
+            op_rotate_a(a);
+        node = a->head;
+        i++;
     }
-    return index;
 }
 

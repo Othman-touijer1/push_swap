@@ -6,7 +6,7 @@
 /*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:43:27 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/13 21:13:46 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/14 15:23:04 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,7 +62,7 @@ int					is_sorted(t_stack *a);
 void				move(t_stack *a, int rank);
 void				simple_sort(t_stack *a, t_stack *b);
 int					calculate_chunk_size(int size);
-int					valid_chunk(t_stack *a, int start, int end);
+void push_chunk(t_stack *a, t_stack *b, int start, int end);
 void				select_algorithm(t_stack *a, t_stack *b, int mode);
 int					get_mode(int argc, char **argv);
 
