@@ -6,7 +6,7 @@
 /*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:43:40 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/13 21:12:44 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/17 15:51:53 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ int	main(int argc, char **argv)
 	int	start;
 	t_stack a;
 	t_stack b;
-	t_node *current;
+	// t_node *current;
 
 	size = 0;
 	if (argc < 2)
@@ -39,18 +39,20 @@ int	main(int argc, char **argv)
 	do_stack(&a, arr, size);
 	b.head = NULL;
 	b.size = 0;
+	//medium_sort(&a, &b);
+	//radix_sort(&a, &b);
 	mode = get_mode(argc, argv);
 	select_algorithm(&a, &b, mode);
 	// simple_sort(&a ,&b);
-	// assign_rank(&a);
-	current = a.head;
-	while(current)
-	{
-		printf("value : %d\n", current->value);
-		current = current->next;
-	}
-	float disorer = this_is_disorder(arr, size);
-	printf("%f\n", disorer * 10);
+	//assign_rank(&a);
+	//current = a.head;
+	// while(current)
+	// {
+	// 	printf("value : %d\n", current->value);
+	// 	current = current->next;
+	// }
+	// float disorer = this_is_disorder(arr, size);
+	// printf("%f\n", disorer * 10);
 	free(arr);
 	return (0);
 }

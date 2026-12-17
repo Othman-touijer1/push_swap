@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   simple_algo.c                                      :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/16 09:41:12 by ottouije          #+#    #+#             */
+/*   Updated: 2026/12/16 09:41:50 by ottouije         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "push_swap.h"
 
 int	is_sorted(t_stack *a)
@@ -41,7 +53,6 @@ void	move(t_stack *a, int rank)
 		while (index > 0)
 		{
 			op_rotate_a(a);
-			//(*rotations)++;
 			index--;
 		}
 	}
@@ -50,7 +61,6 @@ void	move(t_stack *a, int rank)
 		while (index < a->size)
 		{
 			rrotate_a(a);
-			//(*rotations)++;
 			index++;
 		}
 	}
@@ -59,7 +69,6 @@ void	move(t_stack *a, int rank)
 void	simple_sort(t_stack *a, t_stack *b)
 {
 	int	rank;
-
 
 	if (is_sorted(a))
 		return ;
@@ -75,7 +84,4 @@ void	simple_sort(t_stack *a, t_stack *b)
 	{
 		op_push_a(a, b);
 	}
-	// printf("Rotations: %d\n", rotations);
-	// printf("Pushes: %d\n", pushes);
-	// printf("Total: %d\n", rotations + pushes);
 }
