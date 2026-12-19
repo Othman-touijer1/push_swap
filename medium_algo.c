@@ -6,11 +6,14 @@
 /*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 09:40:56 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/17 15:40:58 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/19 16:07:26 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+#include <stdio.h>
+
+
 
 int	calculate_chunk_size(int size)
 {

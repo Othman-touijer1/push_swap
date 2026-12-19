@@ -1,17 +1,17 @@
 NAME = push_swap
 
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -I. -ILIBFT
+CFLAGS = -Wall -Wextra -Werror
 
 
-SRCS = parsing/has_duplicates.c\
-	   parsing/is_valid_num.c\
-	   parsing/parse_args.c\
-	   parsing/check_flags.c\
-	   build_stack/add_back.c\
-	   build_stack/do_stack.c\
-	   build_stack/free_all.c\
-	   build_stack/new_node.c\
+SRCS = has_duplicates.c\
+	   is_valid_num.c\
+	   parse_args.c\
+	   check_flags.c\
+	   add_back.c\
+	   do_stack.c\
+	   free_all.c\
+	   new_node.c\
 	   disorder.c\
 	   rank.c\
 	   op_swap.c\
@@ -22,6 +22,9 @@ SRCS = parsing/has_duplicates.c\
 	   get_mode.c\
 	   medium_algo.c\
 	   complex_algo.c\
+	   ft_atoi.c\
+	   ft_strcmp.c\
+	   ft_memcpy.c\
 	   main.c
 
 
@@ -31,8 +34,7 @@ OBJS = $(SRCS:.c=.o)
 all: $(NAME)
 
 $(NAME): $(OBJS)
-		make -C LIBFT
-		$(CC) $(CFLAGS) $(OBJS) LIBFT/libft.a -o $(NAME)
+		$(CC) $(CFLAGS) $(OBJS) -o $(NAME)
 
 %.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@

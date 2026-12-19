@@ -6,12 +6,12 @@
 /*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 20:25:53 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/16 20:25:56 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/19 16:07:19 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
+#include <stdio.h>
 int	get_max_bits(int size)
 {
 	int	max;
@@ -27,13 +27,6 @@ int	get_max_bits(int size)
 	return (bits);
 }
 
-void	push_all_back(t_stack *a, t_stack *b)
-{
-	while (b->size > 0)
-	{
-		op_push_a(a, b);
-	}
-}
 void	radix_pass(t_stack *a, t_stack *b, int bit)
 {
 	int	num;
@@ -49,19 +42,23 @@ void	radix_pass(t_stack *a, t_stack *b, int bit)
 			op_rotate_a(a);
 		i++;
 	}
+	while (b->size > 0)
+		op_push_a(a, b);
 }
 
 void	radix_sort(t_stack *a, t_stack *b)
 {
-	int max_bits = get_max_bits(a->size);
-	int bit = 0;
+	int	max_bits;
+	int	bit;
+
+	bit = 0;
+	max_bits = get_max_bits(a->size);
 	assign_rank(a);
 	if (is_sorted(a) == 1)
 		return ;
 	while (bit < max_bits)
 	{
 		radix_pass(a, b, bit);
-		push_all_back(a, b);
 		bit++;
 	}
 }
