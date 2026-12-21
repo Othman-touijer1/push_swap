@@ -3,15 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   complex_algo.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ottouije <ottouije@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 20:25:53 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/19 16:07:19 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/21 15:09:48 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-#include <stdio.h>
+
 int	get_max_bits(int size)
 {
 	int	max;

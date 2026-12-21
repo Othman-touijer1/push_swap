@@ -3,16 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   simple_algo.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ottouije <ottouije@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 09:41:12 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/19 16:07:31 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/21 15:16:07 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-#include <stdio.h>
-
 
 int	is_sorted(t_stack *a)
 {

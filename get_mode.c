@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_mode.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ottouije <ottouije@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 09:42:08 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/19 16:07:39 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/21 15:12:43 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,13 +44,13 @@ void	select_algorithm(t_stack *a, t_stack *b, int mode, float disorder)
 		medium_sort(a, b);
 	else if (mode == COMPLEX)
 		radix_sort(a, b);
-	else if(mode == ADAPTIVE)
+	else if (mode == ADAPTIVE)
 	{
-		if(disorder <= 0.2)
+		if (disorder <= 0.2)
 			simple_sort(a, b);
-		if(disorder > 0.2 && disorder <= 0.5)
+		if (disorder > 0.2 && disorder <= 0.5)
 			medium_sort(a, b);
-		else if(disorder > 0.5)
+		else if (disorder > 0.5)
 			radix_sort(a, b);
 	}
 }

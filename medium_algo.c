@@ -3,17 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   medium_algo.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ottouije <ottouije@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 09:40:56 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/19 16:07:26 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/21 15:14:40 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-#include <stdio.h>
-
-
 
 int	calculate_chunk_size(int size)
 {

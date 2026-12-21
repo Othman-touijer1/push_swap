@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   disorder.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ottouije <ottouije@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 20:11:13 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/19 16:07:51 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/21 15:31:57 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,8 +20,8 @@ float	this_is_disorder(int *arr, int size)
 	int		pairs;
 	int		mist;
 
-	if(size < 2)
-		return(0);
+	if (size < 2)
+		return (0);
 	i = 0;
 	pairs = 0;
 	mist = 0;
