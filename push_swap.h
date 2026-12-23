@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ottouije <ottouije@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ottouije <ottouije@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:43:27 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/19 16:46:39 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/23 20:28:49 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,17 +24,24 @@ typedef struct s_node
 	struct s_node	*next;
 }					t_node;
 
-# define SIMPLE 1
-# define MEDIUM 2
-# define COMPLEX 3
-# define ADAPTIVE 4
-
 typedef struct p_stack
 {
 	t_node			*head;
 	int				size;
 }					t_stack;
 
+typedef struct s_bench
+{
+	int bench_sit;
+	float disorder;
+	int mode;
+	int count[11];
+}	t_bench;
+
+# define SIMPLE 1
+# define MEDIUM 2
+# define COMPLEX 3
+# define ADAPTIVE 4
 int					is_valid_num(char *str);
 int					has_duplicates(int *arr, int size);
 int					count_num(int argc, char **argv, int start);

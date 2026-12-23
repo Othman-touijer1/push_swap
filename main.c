@@ -6,7 +6,7 @@
 /*   By: ottouije <ottouije@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:43:40 by ottouije          #+#    #+#             */
-/*   Updated: 2026/12/21 17:18:44 by ottouije         ###   ########.fr       */
+/*   Updated: 2026/12/23 17:54:44 by ottouije         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,7 +56,7 @@ int	main(int argc, char **argv)
 	arr = read_from_in(argc, argv, &size);
 	if (!arr || do_stack(&a, arr, size) == 0)
 	{
-		free(arr);
+		//free(arr);
 		write(2, "Error\n", 6);
 		return (1);
 	}
@@ -64,7 +64,6 @@ int	main(int argc, char **argv)
 	b.head = NULL;
 	b.size = 0;
 	select_algorithm(&a, &b, get_mode(argc, argv), disorder);
-	// print_stack(&a);
 	free_all(&a);
 	free_all(&b);
 	free(arr);
